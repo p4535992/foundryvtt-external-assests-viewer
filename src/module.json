@@ -1,0 +1,49 @@
+{
+  "id": "external-assests-viewer",
+  "title": "External Assets Viewer",
+  "description": "Foundry VTT 14 integration for External Assets Viewer. This initial build provides settings and a status API.",
+  "version": "14.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "p4535992",
+      "url": "https://github.com/p4535992"
+    }
+  ],
+  "esmodules": ["module.js"],
+  "scripts": [],
+  "styles": ["styles/module.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    }
+  ],
+  "packs": [],
+  "packFolders": [],
+  "persistentStorage": false,
+  "relationships": {
+    "systems": [],
+    "requires": []
+  },
+  "socket": true,
+  "library": false,
+  "url": "https://github.com/p4535992/foundryvtt-external-assests-viewer",
+  "manifest": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases/latest/download/module.json",
+  "download": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases/download/14.0.0/module.zip",
+  "license": "https://github.com/p4535992/foundryvtt-external-assests-viewer/blob/main/LICENSE",
+  "readme": "https://github.com/p4535992/foundryvtt-external-assests-viewer/blob/main/README.md",
+  "bugs": "https://github.com/p4535992/foundryvtt-external-assests-viewer/issues",
+  "changelog": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases",
+  "media": []
+}

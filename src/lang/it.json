@@ -1,0 +1,34 @@
+{
+  "external-assests-viewer": {
+    "Settings": {
+      "ReportIssue": "Segnala un problema",
+      "Debug": {
+        "Name": "Abilita i messaggi di debug",
+        "Hint": "Mostra i messaggi di diagnostica del modulo nella console di questo browser. L’impostazione globale di debug degli hook di Foundry resta invariata."
+      },
+      "Reset": {
+        "Name": "Ripristina i valori predefiniti",
+        "Label": "Ripristina le impostazioni predefinite",
+        "Confirm": "Ripristina",
+        "Cancel": "Annulla",
+        "Prompt": "Ripristinare le impostazioni visibili di questo modulo? Le impostazioni del mondo riguardano tutti. Quelle personali valgono per il tuo utente o browser. Salva le altre modifiche prima di continuare."
+      }
+    },
+    "Application": {
+      "Title": "Impostazioni del modulo",
+      "Description": "Scegli se mostrare i messaggi di diagnostica di External Assets Viewer nella console di questo browser.",
+      "DebugLabel": "Messaggi di debug",
+      "Enabled": "Attivi",
+      "Disabled": "Disattivati",
+      "EnableDebug": "Abilita i messaggi di debug",
+      "DisableDebug": "Disabilita i messaggi di debug",
+      "Note": "Preferenza salvata per questo client."
+    },
+    "Warnings": {
+      "LibWrapperFallback": "Il modulo usa la versione di base integrata di libWrapper. Attiva il modulo libWrapper per migliorare la compatibilità con gli altri moduli."
+    },
+    "Errors": {
+      "Operation": "Operazione non riuscita ({operation}). Consulta la console del browser per i dettagli."
+    }
+  }
+}
