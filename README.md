@@ -1,5 +1,8 @@
 # External Assets Viewer
 
+> [!NOTE]
+> Please [report any issues or feature requests here](https://github.com/p4535992/foundryvtt-soft-delete-file/issues)!
+
 External Assets Viewer loads private media from direct HTTPS links in Foundry VTT 14. A GM configures the sources once per world. Players use the original links without a separate login prompt. Unmatched URLs follow Foundry's normal loading path.
 
 ## Installation
