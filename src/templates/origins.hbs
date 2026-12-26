@@ -1,0 +1,76 @@
+<div class="asset-origins">
+    <p>{{ labels.Hint }}</p>
+    <ul class="origin-list">
+        {{#each origins}}
+        <li data-provider="{{ provider }}" data-project="{{ project }}">
+            <div>
+                <strong>{{ name }} · {{ project }}</strong>
+                <small>{{ status }}</small>
+            </div>
+            <button
+                type="button"
+                data-action="editOrigin"
+                title="{{ ../labels.Edit }}"
+                aria-label="{{ ../labels.Edit }} {{ project }}"
+            >
+                <i class="fa-solid fa-key" aria-hidden="true"></i>
+            </button>
+            <button
+                type="button"
+                data-action="removeOrigin"
+                title="{{ ../labels.Remove }}"
+                aria-label="{{ ../labels.Remove }} {{ project }}"
+            >
+                <i class="fa-solid fa-trash" aria-hidden="true"></i>
+            </button>
+        </li>
+        {{else}}
+        <li>{{ labels.Empty }}</li>
+        {{/each}}
+    </ul>
+    <label>
+        {{ labels.Provider }}
+        <select name="provider">
+            {{#each providers}}
+            <option value="{{ id }}">{{ name }}</option>
+            {{/each}}
+        </select>
+    </label>
+    <label>
+        <span data-source-label></span>
+        <input type="text" name="project" autocomplete="off" spellcheck="false" required />
+    </label>
+    <fieldset hidden disabled data-s3>
+        <label>
+            {{ labels.Region }}
+            <input type="text" name="region" placeholder="eu-west-1" required />
+        </label>
+        <label>
+            Access Key ID
+            <input type="text" name="accessKeyId" autocomplete="off" spellcheck="false" required />
+        </label>
+        <label>
+            {{ labels.SessionToken }}
+            <input type="password" data-session-token autocomplete="new-password" spellcheck="false" />
+        </label>
+    </fieldset>
+    <label>
+        <span data-token-label></span>
+        <input type="password" data-token autocomplete="new-password" spellcheck="false" required />
+    </label>
+    <small data-warning></small>
+    <label class="source-consent">
+        <input type="checkbox" data-consent required />
+        {{ labels.Consent }}
+    </label>
+    <button type="submit">
+        <i class="fa-solid fa-check" aria-hidden="true"></i>
+        {{ labels.Save }}
+    </button>
+    <hr />
+    <button type="button" data-action="clearCache">
+        <i class="fa-solid fa-broom" aria-hidden="true"></i>
+        {{ labels.ClearCache }}
+    </button>
+    <small>{{ labels.CacheHint }}</small>
+</div>

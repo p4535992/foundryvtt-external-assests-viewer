@@ -40,6 +40,8 @@ Hooks.once("external-assests-viewer.ready", (api) => {
 
 After `await api.whenReady`, use `api.socket` for named calls to other clients. The active service is also available at `game.modules.get("external-assests-viewer").socket`. The built-in `getStatus` action returns the receiving client's status snapshot.
 
+The internal `requestAsset` query runs during media loading, including scene initialization before the ready hook. The GM who configured the source checks the sender and resolves the original URL on each request. Responses contain a signed S3 GET, a temporary download link or a Base64 file chunk. A continuation must match the cached file and byte offset. A failed temporary download can request the GM transfer once. Keep grants out of logs and Foundry documents. See [provider strategies](../../README.md#provider-strategies) and [sharing and limits](../../README.md#sharing-and-limits).
+
 ```js
 const gmStatus = await api.socket.executeAsGM("getStatus", {}, { timeout: 5000 });
 console.log(gmStatus);

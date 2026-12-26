@@ -6,10 +6,7 @@
 import { MODULE_ID, translationKey } from "./constants.js";
 import { getLibWrapper } from "./lib/libwrapper-shim.js";
 import { logger } from "./logger.js";
-
-// Add deliberate module integrations here. The starter patches nothing by default.
-// Each entry has { target, wrapper, type: "WRAPPER", options: {} }.
-const definitions = [];
+import { loadSound } from "./media.js";
 let fallbackWarningScheduled = false;
 
 /**
@@ -54,7 +51,7 @@ export function registerWrapper(target, wrapper, type = "WRAPPER", options = {})
  * @returns {void}
  */
 export function registerConfiguredWrappers() {
-  for (const { target, wrapper, type, options } of definitions) {
-    registerWrapper(target, wrapper, type, options);
+  if (typeof foundry.audio?.Sound?.prototype?._load === "function") {
+    registerWrapper("foundry.audio.Sound.prototype._load", loadSound, "MIXED");
   }
 }

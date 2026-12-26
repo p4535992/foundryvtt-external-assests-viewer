@@ -1,7 +1,7 @@
 {
   "name": "external-assests-viewer",
   "version": "14.0.0",
-  "description": "Foundry VTT 14 integration for External Assets Viewer. This initial build provides settings and a status API.",
+  "description": "Use direct links to private media in Foundry VTT 14. GMs configure repositories, cloud files and HTTPS hosts for the world.",
   "private": true,
   "type": "module",
   "main": "module.js",
@@ -66,5 +66,9 @@
   },
   "lint-staged": {
     "*": "prettier --write --ignore-unknown"
+  },
+  "dependencies": {
+    "@smithy/signature-v4": "5.7.6",
+    "aws-sigv4-sign": "2.0.2"
   }
 }

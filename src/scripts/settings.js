@@ -6,6 +6,7 @@
 import { MODULE_ID, translationKey } from "./constants.js";
 import { registerResetMenu } from "./settings-reset.js";
 import { configureLogging } from "./logger.js";
+import { clearAssetCache } from "./asset-cache.js";
 
 /** Module-scoped settings keys for diagnostics. */
 export const SETTING_KEYS = Object.freeze({
@@ -54,6 +55,15 @@ function addIssueTrackerLink(_app, element) {
  * @returns {void}
  */
 export function registerSettings() {
+  // Only provider, project/host and owner ID are synchronized with the world.
+  game.settings.register(MODULE_ID, "origins", {
+    name: translationKey("Origins.Title"),
+    scope: "world",
+    config: false,
+    type: Array,
+    default: [],
+    onChange: clearAssetCache,
+  });
   game.settings.register(MODULE_ID, SETTING_KEYS.debug, {
     name: translationKey("Settings.Debug.Name"),
     hint: translationKey("Settings.Debug.Hint"),

@@ -24,6 +24,15 @@ Copy the built directory into `Data/modules/` or link it for development.
 3. Start Foundry normally or use `npm run foundry -- --version 14` with the configured launcher.
 4. Enable **External Assets Viewer** in a test world. Run the [status macro](api/api.md), toggle debug logging and reload the browser to check that the setting persists.
 
+## Adding a media provider
+
+The [AssetProvider class](../src/scripts/providers/asset-provider.js) defines the common contract. The [provider registry](../src/scripts/providers/registry.js) supplies both the GM menu and the URL resolver. Each provider has a stable settings ID and a stateless implementation. Keep credentials local to a single operation.
+
+1. Implement `normalize` for the settings field and `resolve` for direct HTTPS links. Return a decoded filename separately from the API endpoint. Only GM transfers may use a null filename for an opaque file ID.
+2. Implement the authentication headers and credential fields the provider needs. The default delivery method is GM transfer. For temporary links extend `TemporaryLinkProvider`. Amazon S3, MinIO and Cloudflare R2 each extend `S3CompatibleProvider` to share signing and session-token handling.
+3. Register the provider and add its example to both language files. Keep format checks in [media-formats.js](../src/scripts/providers/media-formats.js) and source ownership, cache management and socket transfers in [origins.js](../src/scripts/origins.js).
+4. Test supported and unsupported filenames, untrusted MIME types, GM-only credentials and the player delivery method in `tests/runtime.test.js`.
+
 ## Source and packaging
 
 The manifest in `src/module.json`, the npm package and `src/scripts/constants.js` share a version. The entry point `src/module.js` binds Foundry's `init`, `setup` and `ready` hooks. The settings application uses `src/templates/module-settings.hbs`, `src/styles/module.scss` and the translations in `src/lang/`.

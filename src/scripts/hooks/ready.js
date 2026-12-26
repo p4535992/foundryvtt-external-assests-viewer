@@ -1,5 +1,5 @@
 /**
- * Activate the query service and publish the ready hook.
+ * Expose the query service and publish the ready hook.
  * @module
  */
 
@@ -14,7 +14,6 @@ import { moduleSocket } from "../socket/module-socket.js";
  */
 export async function onReady() {
   await foundry.applications.handlebars.loadTemplates([`${MODULE_PATH}/templates/module-settings.hbs`]);
-  moduleSocket.activate();
   try {
     registerModuleSocket(moduleSocket);
   } catch (error) {
