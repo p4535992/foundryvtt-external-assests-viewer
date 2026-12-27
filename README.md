@@ -5,6 +5,12 @@
 
 External Assets Viewer loads private media from direct HTTPS links in Foundry VTT 14. A GM configures the sources once per world. Players use the original links without a separate login prompt. Unmatched URLs follow Foundry's normal loading path.
 
+## Why we built this module
+
+We built External Assets Viewer so GMs and creators can use maps, tokens, audio, and video from private storage without making those files public or uploading a second copy to Foundry.
+
+For example, you can use a map from a private S3 bucket as a scene background. The GM's browser signs the request for that map, and the secret key stays in the GM's tab. Use read-only credentials scoped to the files you have permission to share with everyone at the table. See [Sharing and limits](#sharing-and-limits).
+
 ## Installation
 
 The module works with any game system and has no required add-on dependencies. Its settings are available in English and Italian.
