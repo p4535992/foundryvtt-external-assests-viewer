@@ -236,7 +236,7 @@
         "src/lang/en.json",
         "src/lang/it.json"
       ],
-      "decision": "Keep the external-assests-viewer identifier and English and Italian translations when adopting updates from the template."
+      "decision": "Keep the external-assets-viewer identifier and English and Italian translations when adopting updates from the template."
     }
   ]
 }

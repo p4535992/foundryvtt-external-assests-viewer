@@ -1,6 +1,6 @@
 # Developing External Assets Viewer
 
-The project uses the [JavaScript and Vite template](https://github.com/p4535992/foundryvtt-module-template/tree/1292b7d9f6fead06de96a2bff86fb58a23d70830). The Foundry ID is **`external-assests-viewer`**. Keep this exact spelling in module paths, settings, translation roots and API calls. The display name is **External Assets Viewer**.
+The project uses the [JavaScript and Vite template](https://github.com/p4535992/foundryvtt-module-template/tree/1292b7d9f6fead06de96a2bff86fb58a23d70830). The Foundry ID is **`external-assets-viewer`**. Keep this exact spelling in module paths, settings, translation roots and API calls. The display name is **External Assets Viewer**.
 
 ## Local setup
 
@@ -13,7 +13,7 @@ npm run check
 
 The install step configures the template's pre-commit formatting hook in a local clone if no other hook path is configured. To skip install scripts, use `npm ci --ignore-scripts`.
 
-The checks cover linting, formatting, translations, generated types, API documentation, tests, a production build and distribution validation. For a build alone, run `npm run build`. Vite produces `dist/external-assests-viewer/`.
+The checks cover linting, formatting, translations, generated types, API documentation, tests, a production build and distribution validation. For a build alone, run `npm run build`. Vite produces `dist/external-assets-viewer/`.
 
 ## Run in Foundry VTT 14
 
@@ -40,8 +40,8 @@ The manifest in `src/module.json`, the npm package and `src/scripts/constants.js
 To prepare a local ZIP and verify it, use a version with a dated entry in [CHANGELOG.md](../CHANGELOG.md).
 
 ```sh
-npm run release:package -- --tag 14.0.0 --repository p4535992/foundryvtt-external-assests-viewer
-npm run verify:package -- --artifacts artifacts --tag 14.0.0 --repository p4535992/foundryvtt-external-assests-viewer
+npm run release:package -- --tag 14.0.0 --repository p4535992/foundryvtt-external-assets-viewer
+npm run verify:package -- --artifacts artifacts --tag 14.0.0 --repository p4535992/foundryvtt-external-assets-viewer
 ```
 
 The commands write and verify `artifacts/module.zip` and `artifacts/module.json` locally. Publishing is a separate manual workflow. The manifest's GitHub install links become available after publication.

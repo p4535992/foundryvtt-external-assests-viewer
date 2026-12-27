@@ -4,7 +4,7 @@
  */
 
 /** Stable Foundry package identifier. */
-export const MODULE_ID = "external-assests-viewer";
+export const MODULE_ID = "external-assets-viewer";
 /** Display name used in application windows. */
 export const MODULE_TITLE = "External Assets Viewer";
 /** Source version validated against the manifest. */

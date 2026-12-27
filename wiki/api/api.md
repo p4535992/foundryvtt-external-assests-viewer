@@ -1,9 +1,9 @@
 # External Assets Viewer API
 
-Macros and other modules can access the API at `game.modules.get("external-assests-viewer").api` after Foundry's `init` hook. In a running world, try this in the browser console.
+Macros and other modules can access the API at `game.modules.get("external-assets-viewer").api` after Foundry's `init` hook. In a running world, try this in the browser console.
 
 ```js
-const api = game.modules.get("external-assests-viewer").api;
+const api = game.modules.get("external-assets-viewer").api;
 await api.whenReady;
 console.log(api.getStatus());
 await api.openSettings();
@@ -31,14 +31,14 @@ export async function inspectModule(api) {
 An integration that starts before the module can register a listener for the module-specific ready hook. Foundry passes the initialized API to the callback.
 
 ```js
-Hooks.once("external-assests-viewer.ready", (api) => {
+Hooks.once("external-assets-viewer.ready", (api) => {
     console.log(api.getStatus());
 });
 ```
 
 ## Remote calls
 
-After `await api.whenReady`, use `api.socket` for named calls to other clients. The active service is also available at `game.modules.get("external-assests-viewer").socket`. The built-in `getStatus` action returns the receiving client's status snapshot.
+After `await api.whenReady`, use `api.socket` for named calls to other clients. The active service is also available at `game.modules.get("external-assets-viewer").socket`. The built-in `getStatus` action returns the receiving client's status snapshot.
 
 The internal `requestAsset` query runs during media loading, including scene initialization before the ready hook. The GM who configured the source checks the sender and resolves the original URL on each request. Responses contain a signed S3 GET, a temporary download link or a Base64 file chunk. A continuation must match the cached file and byte offset. A failed temporary download can request the GM transfer once. Keep grants out of logs and Foundry documents. See [provider strategies](../../README.md#provider-strategies) and [sharing and limits](../../README.md#sharing-and-limits).
 

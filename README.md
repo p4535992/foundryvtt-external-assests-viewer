@@ -1,7 +1,7 @@
 # External Assets Viewer
 
 > [!NOTE]
-> Please [report any issues or feature requests here](https://github.com/p4535992/foundryvtt-soft-delete-file/issues)!
+> Please [report any issues or feature requests here](https://github.com/p4535992/foundryvtt-external-assets-viewer/issues)!
 
 External Assets Viewer loads private media from direct HTTPS links in Foundry VTT 14. A GM configures the sources once per world. Players use the original links without a separate login prompt. Unmatched URLs follow Foundry's normal loading path.
 
@@ -9,7 +9,7 @@ External Assets Viewer loads private media from direct HTTPS links in Foundry VT
 
 The module works with any game system and has no required add-on dependencies. Its settings are available in English and Italian.
 
-1. Extract the built `module.zip` into your Foundry user data directory under `Data/modules/`. The archive includes the module folder. Check that the manifest is at `Data/modules/external-assests-viewer/module.json`.
+1. Extract the built `module.zip` into your Foundry user data directory under `Data/modules/`. The archive includes the module folder. Check that the manifest is at `Data/modules/external-assets-viewer/module.json`.
 2. Restart Foundry, open a world and enable **External Assets Viewer** under **Manage Modules**.
 3. As GM, open **Configure Settings → External Assets Viewer → Manage sources**.
 
@@ -86,13 +86,13 @@ Media already displayed or playing stays active. The command leaves Foundry’s 
 Run this script macro in an active world to check the local module status and open its settings window.
 
 ```js
-const api = game.modules.get("external-assests-viewer").api;
+const api = game.modules.get("external-assets-viewer").api;
 await api.whenReady;
 console.log(api.getStatus());
 await api.openSettings();
 ```
 
-See the [API guide](wiki/api/api.md) for GM status queries and the [development guide](wiki/development.md) to build from source. Report problems on [GitHub Issues](https://github.com/p4535992/foundryvtt-external-assests-viewer/issues).
+See the [API guide](wiki/api/api.md) for GM status queries and the [development guide](wiki/development.md) to build from source. Report problems on [GitHub Issues](https://github.com/p4535992/foundryvtt-external-assets-viewer/issues).
 
 ## Credits and license
 

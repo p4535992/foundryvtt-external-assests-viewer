@@ -1,5 +1,5 @@
 {
-  "id": "external-assests-viewer",
+  "id": "external-assets-viewer",
   "title": "External Assets Viewer",
   "description": "Use direct links to private media in Foundry VTT 14. GMs configure repositories, cloud files and HTTPS hosts for the world.",
   "version": "14.0.0",
@@ -38,12 +38,12 @@
   },
   "socket": true,
   "library": false,
-  "url": "https://github.com/p4535992/foundryvtt-external-assests-viewer",
-  "manifest": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases/latest/download/module.json",
-  "download": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases/download/14.0.0/module.zip",
-  "license": "https://github.com/p4535992/foundryvtt-external-assests-viewer/blob/main/LICENSE",
-  "readme": "https://github.com/p4535992/foundryvtt-external-assests-viewer/blob/main/README.md",
-  "bugs": "https://github.com/p4535992/foundryvtt-external-assests-viewer/issues",
-  "changelog": "https://github.com/p4535992/foundryvtt-external-assests-viewer/releases",
+  "url": "https://github.com/p4535992/foundryvtt-external-assets-viewer",
+  "manifest": "https://github.com/p4535992/foundryvtt-external-assets-viewer/releases/latest/download/module.json",
+  "download": "https://github.com/p4535992/foundryvtt-external-assets-viewer/releases/download/14.0.0/module.zip",
+  "license": "https://github.com/p4535992/foundryvtt-external-assets-viewer/blob/main/LICENSE",
+  "readme": "https://github.com/p4535992/foundryvtt-external-assets-viewer/blob/main/README.md",
+  "bugs": "https://github.com/p4535992/foundryvtt-external-assets-viewer/issues",
+  "changelog": "https://github.com/p4535992/foundryvtt-external-assets-viewer/releases",
   "media": []
 }
